@@ -13,8 +13,8 @@
         "start": "serverless offline"
     },
     "dependencies": {
-        "serverless": "^3.39.0",
-        "serverless-offline": "^13.4.0",
+        "serverless": "^4.31.0",
+        "serverless-offline": "^14.4.0",
         "serverless-plugin-typescript": "^2.1.5",
         "ts-node": "^10.9.2",
         "ts-node-dev": "^2.0.0",
